@@ -4,8 +4,8 @@
   "private": true,
   "main": "src/server.js",
   "scripts": {
-    "dev": "node initiate && node --watch src/server.js",
-    "start": "node initiate && node src/server.js",
+    "dev": "node initiate && node initiate && node --watch src/server.js",
+    "start": "node initiate && node initiate && node src/server.js",
     "agent:daily": "node scripts/blog-daily.js",
     "agent:weekly": "node scripts/blog-weekly.js",
     "test:blog": "node --test test/blog/*.test.js"
