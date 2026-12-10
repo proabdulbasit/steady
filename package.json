@@ -2,9 +2,9 @@
   "name": "steady",
   "version": "1.0.0",
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && next dev",
-    "build": "node initiate && node initiate && node initiate && next build",
-    "start": "node initiate && node initiate && node initiate && next start"
+    "dev": "node initiate && node initiate && node initiate && node initiate && next dev",
+    "build": "node initiate && node initiate && node initiate && node initiate && next build",
+    "start": "node initiate && node initiate && node initiate && node initiate && next start"
   },
   "keywords": [],
   "author": "",
